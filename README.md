@@ -13,7 +13,7 @@
 
 免费开源 · 离线使用 · 不用注册
 
-[安装](#安装) · [更新](#更新) · [常见问题](#常见问题) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/chenyihao009/LiShun-Storyboard/issues/new/choose)
+[下载使用教程（3 分 45 秒 · MP4）](https://github.com/chenyihao009/LiShun-Storyboard/releases/download/v1.6/LiShun-Storyboard-Tutorial.mp4) · [安装](#安装) · [更新](#更新) · [常见问题](#常见问题) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/chenyihao009/LiShun-Storyboard/issues/new/choose)
 
 </div>
 
