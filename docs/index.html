@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用教程 · 理顺分镜</title>
+<meta name="description" content="用 3 分 45 秒跟着「安全绳」案例，从新建项目、写文案到生成、修改和整理分镜。点击章节可直接跳到对应操作。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="images/logo.png">
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.55 system-ui,"Microsoft YaHei UI",sans-serif;color:#202124;background:#f8f9fb;--line:#e0e3eb;--muted:#626b78;--blue:#2359c4}
+body,h1,h2,p{margin:0}
+a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}
+button{background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #87acf9;outline-offset:2px}
+.wrap{max-width:1416px;padding:0 clamp(20px,4.2vw,66px);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header .wrap,.brand,nav,.title,.info,nav a,.details{display:flex;align-items:center}
+header .wrap,.title,.details{justify-content:space-between}
+header .wrap{height:74px}
+.brand{font-size:21px;font-weight:740;gap:11px}
+.brand img{width:37px;height:37px;border-radius:10px}
+nav{gap:26px;font-size:14px}
+nav a{gap:6px}
+nav a:hover,.details a:hover{color:var(--blue)}
+nav .install{background:#202124;color:white;padding:9px 16px;border-radius:7px;font-weight:600}
+nav .install:hover{background:#393b41;color:white}
+svg{width:17px;height:17px;vertical-align:-3px}
+.title{padding:35px 0 24px}
+h1{font-size:clamp(24px,2.2vw,32px);letter-spacing:-.5px;line-height:1.4}
+.info{gap:12px;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.container{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,27%);gap:24px;align-items:start;margin-bottom:60px}
+.player{position:relative;isolation:isolate;overflow:hidden;background:#111317;border-radius:14px;box-shadow:0 6px 18px #101d3510;aspect-ratio:16/9}
+video{width:100%;height:100%;display:block}
+#play{position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:100%;background:#101a2ecc;color:white;box-shadow:0 4px 16px #0002;transition:background .15s}
+#play:hover{background:#285fcf}
+#play svg{width:33px;height:33px;transform:translateX(2px)}
+.details{gap:12px;padding:21px 1px 8px;flex-wrap:wrap}
+#now{font-size:18px;font-weight:650}
+.details a,#error a{font-size:14px;color:var(--blue);white-space:nowrap}
+.intro,#error{color:var(--muted);font-size:14px}
+#error{padding-bottom:12px}
+aside{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+h2{display:flex;justify-content:space-between;align-items:center;font-size:17px;padding:16px 19px;border-bottom:1px solid var(--line)}
+h2 span{font-size:13px;font-weight:400;color:var(--muted)}
+#list{padding:8px;display:grid;gap:1px}
+#list button{display:grid;grid-template-columns:1.8em 1fr auto;align-items:center;text-align:left;gap:7px;border-radius:7px;padding:10px 11px;font-size:14px;line-height:1.45}
+#list button:hover{background:#f5f6fa}
+#list i,#list time{font:13px/1.5 ui-monospace,Consolas,monospace;color:var(--muted)}
+#list button[aria-current=true]{background:#ebf1ff;color:var(--blue);font-weight:650}
+#list [aria-current=true] :is(i,time){color:inherit}
+@media(max-width:980px){.container{grid-template-columns:1fr;gap:22px}.title{padding:26px 0 18px}#list{grid-template-columns:1fr 1fr;column-gap:12px}}
+@media(max-width:660px){header .wrap{height:60px}.brand{font-size:17px;gap:7px}.brand img{width:31px;height:31px}nav{gap:12px;font-size:13px}nav .install{padding:7px 10px}nav a span,nav svg{display:none}.title{padding:22px 0 15px}.info{font-size:12px;gap:6px}.player{border-radius:10px}#play{height:46px;width:46px;top:50%}#play svg{height:24px;width:24px}#list{grid-template-columns:1fr}#now{font-size:16px}.details{padding:14px 0 6px}.details a,.intro{font-size:13px}.container{gap:18px}.wrap{padding:0 16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="https://github.com/chenyihao009/LiShun-Storyboard"><img src="images/logo.png" alt="">理顺分镜</a>
+<nav><a href="https://github.com/chenyihao009/LiShun-Storyboard">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a class="install" href="https://github.com/chenyihao009/LiShun-Storyboard/releases/latest/download/LiShun-Storyboard-Windows.zip"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>下载 Windows 版</a></nav>
+</div></header>
+<main class="wrap">
+<div class="title"><h1>使用教程</h1><div class="info">03:45 <span>·</span> 1080p</div></div>
+<div class="container"><section>
+<div class="player">
+<video controls playsinline preload="metadata" poster="images/tutorial.jpg" aria-label="理顺分镜使用教程"><source src="https://github.com/chenyihao009/LiShun-Storyboard/releases/download/v1.6/LiShun-Storyboard-Tutorial.mp4" type="video/mp4"></video>
+<button id="play" aria-label="播放教程" hidden><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M7 4q0-2 2-1l20 12q2 1 0 2L9 29q-2 1-2-1z"/></svg></button>
+</div>
+<div class="details"><p id="now" aria-live="polite">理顺分镜快速上手</p><a href="https://github.com/chenyihao009/LiShun-Storyboard/releases/download/v1.6/LiShun-Storyboard-Tutorial.mp4">下载教程 MP4 ↓</a></div>
+<p id="error" hidden>视频加载失败，请刷新重试，或下载原片观看。</p>
+<p class="intro">跟着「安全绳」案例，从文案开始，完成第一张分镜表，再根据修改意见做出下一版。</p>
+</section>
+<aside><h2>视频目录 <span>12 个步骤</span></h2><div id="list"></div></aside>
+</div>
+</main>
+<script>
+const chapters=[[0,'理顺分镜快速上手'],[36.8,'下载并打开理顺分镜'],[42.3,'新建项目'],[53.5,'写文案'],[63.1,'放参考图（可选）'],[77.5,'交给 DeepSeek 整理'],[122.9,'刷新分镜，查看 V2'],[136.7,'写修改意见'],[149.4,'发回修改'],[170.7,'刷新分镜，查看 V3'],[182.1,'边看视频边记备注'],[197.1,'把视频放进分镜表'],[204.5,'写字、打星、贴标签']];
+const v=document.querySelector('video'),play=document.getElementById('play'),now=document.getElementById('now'),list=document.getElementById('list');
+const pad=n=>String(n).padStart(2,'0');
+const stamp=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t%60));
+let current=-1;
+function here(){
+ const index=chapters.reduce((a,c,i)=>v.currentTime+0.05>=c[0]?i:a,0);
+ if(index===current)return;
+ current=index;
+ Array.from(list.children).forEach((button,i)=>button.setAttribute('aria-current',String(i===index)));
+ now.textContent=(index?pad(index)+'　':'')+chapters[index][1];
+}
+function start(){v.play().catch(()=>{play.hidden=false})}
+chapters.forEach(([t,label],i)=>{
+ const button=document.createElement('button');
+ button.innerHTML='<i>'+(i?pad(i):'▶')+'</i><span>'+label+'</span><time>'+stamp(t)+'</time>';
+ button.onclick=()=>{v.currentTime=t;here();start();if(innerWidth<=980)v.scrollIntoView({block:'center',behavior:'smooth'})};
+ list.append(button);
+});
+play.hidden=false;play.onclick=start;
+v.addEventListener('play',()=>play.hidden=true);
+v.addEventListener('ended',()=>play.hidden=false);
+v.querySelector('source').addEventListener('error',()=>{document.getElementById('error').hidden=false;play.hidden=true});
+v.addEventListener('timeupdate',here);here();
+</script>
+</body>
+</html>
