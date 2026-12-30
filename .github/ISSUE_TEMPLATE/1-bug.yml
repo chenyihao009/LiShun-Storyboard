@@ -1,0 +1,21 @@
+name: 问题反馈
+description: 哪里出错了、和预期不一样
+labels: [bug]
+body:
+  - type: input
+    attributes:
+      label: 软件版本
+      description: 在软件右上角，例如「正式版 V1.6」
+    validations: {required: true}
+  - type: textarea
+    attributes:
+      label: 做了什么，出现了什么
+      description: 按顺序写操作步骤，最后写看到的结果。有报错请贴原文。
+    validations: {required: true}
+  - type: textarea
+    attributes:
+      label: 截图
+      description: 直接把图片粘贴到这里。截图前请确认里面没有不想公开的内容。
+  - type: input
+    attributes:
+      label: Windows 和 Chrome 版本

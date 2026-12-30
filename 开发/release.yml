@@ -1,0 +1,18 @@
+name: 发布新版
+# 推送 v1.7 这样的标签后，自动打包，并在 Releases 里建好下载页和更新说明。
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: 打包
+        run: python3 开发/打包.py "$GITHUB_REF_NAME"
+      - name: 建立下载页
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" 发布/LiShun-Storyboard-Windows.zip --verify-tag --title "理顺分镜 V${GITHUB_REF_NAME#v}" --notes-file 发布/更新说明.md

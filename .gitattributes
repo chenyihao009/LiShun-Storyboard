@@ -1,0 +1,5 @@
+# 更新功能按「软件文件.txt」里的校验值核对文件，换行符必须原样保存
+* -text
+工作台/portable-runtime.js linguist-generated
+工作台/html2canvas.min.js linguist-vendored
+工作台/marked.umd.js linguist-vendored

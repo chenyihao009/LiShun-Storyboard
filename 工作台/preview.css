@@ -1,0 +1,62 @@
+:root { color-scheme:light; font:15px/1.5 "Microsoft YaHei",system-ui,sans-serif; color:#252522; background:#fafaf8; }
+* { box-sizing:border-box; }
+body { margin:0; }
+header { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px; min-height:64px; padding:12px 24px; border-bottom:1px solid #e7e7e3; background:#fff; }
+h1 { margin:0; font-size:20px; overflow-wrap:anywhere; }
+small, figcaption { color:#646460; }
+.edit { margin-left:auto; flex:none; padding:7px 14px; border-radius:6px; background:#242422; color:white; text-decoration:none; }
+nav { display:grid; gap:10px; padding:14px 24px; background:white; border-bottom:1px solid #deded9; }
+nav > div { display:flex; align-items:baseline; gap:16px; }
+nav strong { flex:none; width:3.5em; font-size:14px; }
+.links { display:flex; flex-wrap:wrap; gap:8px; min-width:0; }
+.links a { display:inline-flex; align-items:baseline; gap:10px; text-decoration:none; color:inherit; padding:5px 12px; border:1px solid #d9d9d5; border-radius:6px; overflow-wrap:anywhere; }
+.links a:hover,.links a:focus-visible { border-color:#242422; background:#f6f6f4; }
+.links small,.versionHeading small,.versionHeading a { flex:none; }
+.versionHeading { display:flex; gap:8px 15px; align-items:baseline; padding:14px 0; }
+.versionHeading h2 { margin:0; overflow-wrap:anywhere; }
+.versionHeading a { margin-left:auto; color:#4e4e4b; font-size:14px; text-underline-offset:3px; }
+section.boardVersion,section.scriptVersion { padding:0 24px 20px; }
+.previewSheet { overflow:auto; max-height:calc(100vh - 80px); border:1px solid #deded9; border-radius:6px; background:white; }
+.previewSheet .hint { padding:12px; color:#646460; }
+.scriptText { background:white; border:1px solid #deded9; border-radius:6px; padding:20px 24px; }
+@media (max-width:600px) {
+  header,nav,section.boardVersion,section.scriptVersion { padding-inline:12px; }
+  nav > div { gap:6px; }
+  .versionHeading { gap:8px; }
+}
+@media print {
+  .previewSheet { max-height:none; overflow:visible; }
+  .versionHeading a,.edit { display:none; }
+}
+table { table-layout:fixed; border-spacing:0; width:max-content; min-width:100%; background:#fff; }
+th, td { padding:10px 12px; border:solid #deded9; border-width:0 1px 1px 0; text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+th { position:sticky; top:0; background:#f2f2ef; z-index:1; }
+th:first-child, td:first-child { position:sticky; left:0; background:#f9f9f6; }
+th:first-child { z-index:2; }
+p { margin:4px 0 8px; white-space:pre-wrap; }
+figure { margin:6px 0 12px; }
+figure img { display:block; max-width:100%; max-height:230px; object-fit:contain; }
+figcaption { margin-top:3px; font-size:12px; }
+section { padding:16px 24px; }
+h2 { font-size:18px; }
+details { border-top:1px solid #deded9; padding:10px 0; }
+summary { cursor:pointer; }
+video { display:block; max-width:100%; width:600px; margin:10px 0; }
+
+.scriptText { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.scriptText img { max-width:100%; max-height:65vh; vertical-align:middle; object-fit:contain; }
+:is(#projectScript,.scriptText) :is(h1,h2,h3,h4,h5,h6) { margin: .85em 0 .3em; line-height: 1.35; font-weight: 700; }
+:is(#projectScript,.scriptText) h1 { font-size: 1.65em; }
+:is(#projectScript,.scriptText) h2 { font-size: 1.38em; }
+:is(#projectScript,.scriptText) h3 { font-size: 1.18em; }
+:is(#projectScript,.scriptText) p { margin: .35em 0; }
+:is(#projectScript,.scriptText) :is(ul,ol) { margin: .35em 0; padding-inline-start: 1.8em; }
+:is(#projectScript,.scriptText) blockquote { margin: .5em 0; padding-inline-start: 1em; border-inline-start: 3px solid #ccc; }
+:is(#projectScript,.scriptText) pre { overflow-x:auto; white-space:pre-wrap; padding:.6em; background:#f5f5f3; }
+
+.imageMarks { display:inline-flex; gap:4px; flex-wrap:wrap; }
+.ratingBadge,.tagBadge { padding:1px 6px; border-radius:4px; font-weight:600; }
+.ratingBadge { color:#ffd25b; background:#292923; }
+
+.previewWbScroll {overflow:auto;max-height:80vh;background:#f5f5f3}.previewWb {position:relative}.previewWbItem {position:absolute;margin:0}.previewWbItem>img {width:100%;height:100%;max-width:none;max-height:none;object-fit:contain}.previewWbItem .imageMarks {position:absolute;right:0;bottom:0}.previewWbItem figcaption {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

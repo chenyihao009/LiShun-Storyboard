@@ -1,0 +1,222 @@
+{
+  "format": "lishun-1",
+  "id": "02ca9ec3-e150-4074-abb6-2bbae60cfc96",
+  "name": "格子视频",
+  "originalFolderName": "格子视频",
+  "cols": [
+    {
+      "name": "画面描述",
+      "width": 240,
+      "visual": false,
+      "id": "C001"
+    },
+    {
+      "name": "分镜图",
+      "width": 340,
+      "visual": true,
+      "id": "C002"
+    },
+    {
+      "name": "视频",
+      "width": 340,
+      "visual": true,
+      "id": "C003"
+    },
+    {
+      "name": "备注",
+      "width": 240,
+      "visual": false,
+      "id": "C004"
+    }
+  ],
+  "rows": [
+    {
+      "name": "镜01",
+      "height": 215,
+      "cells": [
+        {
+          "text": "灯塔全景。",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [
+            {
+              "name": "6.jpg",
+              "path": "assets/84dd8ecc-6ea5-42c8-8828-bab7874ae150.jpg"
+            }
+          ],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [
+            {
+              "name": "测试视频.jpg",
+              "path": "assets/c2178d14-a921-401f-bb9b-16a3f5ad5d96.jpg",
+              "video": {
+                "path": "videos/583356b8-8e81-4a17-8951-8113be30a8d0.mp4",
+                "name": "测试视频.mp4",
+                "seconds": 20
+              }
+            }
+          ],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        }
+      ],
+      "id": "S001",
+      "shotCell": {
+        "text": "",
+        "images": [],
+        "pick": 0,
+        "locked": false
+      }
+    },
+    {
+      "name": "镜02",
+      "height": 215,
+      "cells": [
+        {
+          "text": "小船靠近礁石。",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [
+            {
+              "name": "02.jpg",
+              "path": "assets/62c6044b-f252-4988-9ee4-6c2427091493.jpg"
+            }
+          ],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        }
+      ],
+      "id": "S002",
+      "shotCell": {
+        "text": "",
+        "images": [],
+        "pick": 0,
+        "locked": false
+      }
+    },
+    {
+      "name": "镜03",
+      "height": 215,
+      "cells": [
+        {
+          "text": "灯塔顶部。",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [
+            {
+              "name": "03.jpg",
+              "path": "assets/8e0b8256-b42d-4411-8028-c9eeb771ff12.jpg"
+            }
+          ],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        }
+      ],
+      "id": "S003",
+      "shotCell": {
+        "text": "",
+        "images": [],
+        "pick": 0,
+        "locked": false
+      }
+    },
+    {
+      "name": "镜04",
+      "height": 215,
+      "cells": [
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        },
+        {
+          "text": "",
+          "images": [],
+          "pick": 0,
+          "locked": false
+        }
+      ],
+      "id": "S004",
+      "shotCell": {
+        "text": "",
+        "images": [],
+        "pick": 0,
+        "locked": false
+      }
+    }
+  ],
+  "modifiedAt": 1798613949936,
+  "shotColumn": {
+    "id": "SHOT",
+    "name": "镜号",
+    "width": 180
+  },
+  "videos": [
+    {
+      "id": "583356b8-8e81-4a17-8951-8113be30a8d0",
+      "name": "测试视频.mp4",
+      "path": "videos/583356b8-8e81-4a17-8951-8113be30a8d0.mp4",
+      "memo": "",
+      "marks": []
+    }
+  ]
+}
